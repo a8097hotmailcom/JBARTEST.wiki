@@ -12,5 +12,9 @@ To achieve the above use case, the following components are required:
 
 # Annotations
 
+I set up Jenkins on Docker on Ubuntu on a virtual machine on my laptop. At first I couldn't get the Jenkins Web GUI to always show when entering localhost:8080. I think my earlier installation of Jenkins became corrupted because I simply had to run the `sudo apt-get update` and `sudo apt-get install jenkins` commands, and it worked. Interestingly, I did not lose any of the jobs that I had created earlier.
+
+My next task is to clone my work so it could be used "turnkey" by me or someone else.
+
 < Enter a log about the development experience here. >
  
