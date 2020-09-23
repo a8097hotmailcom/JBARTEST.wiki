@@ -15,6 +15,4 @@ I set up Jenkins on Docker on Ubuntu on a virtual machine on my laptop. At first
 One of these jobs is a pipeline that automatically pulls whatever is checked into a Github repository, builds it, and logs the results.
 
 My next task is to clone my work so it could be used "turnkey" by me or someone else as a code delivery pipeline.
-
-< Enter a log about the development experience here. >
  
