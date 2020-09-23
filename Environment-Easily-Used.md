@@ -6,9 +6,7 @@ To achieve the above use case, the following components are required:
 * Github account
 * Jenkins
 * Docker container
-* Docker Hub account
 * Ubantu
-* Cloud-based infrastructure
 
 # Annotations
 
